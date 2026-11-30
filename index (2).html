@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101426">
+<title>NEO MONEY — Shaxsiy moliya</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#0b1020;--panel:#171e31;--panel2:#1c263a;--line:#ffffff12;--muted:#8490ad;--text:#edf1ff;--blue:#526dff;--cyan:#42dfd0;--purple:#9a63ff;--green:#43dfa0;--red:#ff668c;--yellow:#ffc45d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#273d83 0,transparent 38%),radial-gradient(ellipse at 95% 100%,#45256e 0,transparent 32%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh}button,input,select{font:inherit}.app{display:grid;grid-template-columns:265px 1fr;min-height:100vh}.sidebar{background:#101729d9;border-right:1px solid var(--line);padding:27px 19px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:13px;padding:4px 11px 35px}.logo{height:43px;width:43px;border-radius:14px;background:linear-gradient(135deg,#4be2d2,#586bff 60%,#a65bff);display:grid;place-items:center;color:#081022;font-size:26px;font-weight:900;box-shadow:0 8px 30px #536cff55}.brand b{font:900 20px Manrope;letter-spacing:3px}.brand small{display:block;color:#64718e;font-size:10px;letter-spacing:2px;margin-top:3px}.navlabel{font-size:10px;letter-spacing:2px;color:#62708e;padding:0 13px 12px}.nav{display:grid;gap:7px}.nav button{border:1px solid transparent;background:transparent;color:#9ba7c4;text-align:left;padding:13px 14px;border-radius:15px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:13px}.nav button .ico{font-size:18px;width:22px;text-align:center}.nav button.active,.nav button:hover{background:linear-gradient(100deg,#526dff38,#526dff12);border-color:#667bff45;color:#fff;box-shadow:inset 3px 0 #7185ff}.profile{margin-top:auto;border:1px solid var(--line);background:#ffffff08;border-radius:18px;padding:13px;display:flex;align-items:center;gap:11px}.avatar{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#566eff,#b15dff);display:grid;place-items:center;font-weight:900}.profile small{display:block;color:#697797;font-size:11px;margin-top:3px}.main{padding:42px clamp(20px,4vw,62px) 60px;max-width:1600px;width:100%;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:32px}.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase}.top h1{font:900 clamp(32px,4vw,48px) Manrope;margin:12px 0 4px;letter-spacing:-2px}.sub{color:var(--muted);font-size:15px}.datepill{border:1px solid var(--line);background:#ffffff09;padding:13px 17px;border-radius:30px;color:#aab5d1;font-size:13px;white-space:nowrap}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:22px}.card{background:linear-gradient(145deg,#202b42e8,#171e30ed);border:1px solid #ffffff14;border-radius:23px;padding:22px;box-shadow:0 16px 40px #0002;min-width:0}.card.primary{background:linear-gradient(135deg,#354ba9,#293b83 70%,#26366d);border-color:#8293ff55}.card .label{font-size:11px;color:#9ba8c8;letter-spacing:1.6px;text-transform:uppercase}.amount{font:900 clamp(22px,2.4vw,30px) Manrope;margin:17px 0 8px;letter-spacing:-1px}.amount small{font:600 12px 'DM Sans';color:#9eabca}.hint{font-size:12px;color:#72809f}.green{color:var(--green)}.red{color:var(--red)}.cyan{color:var(--cyan)}.purple{color:#bd9cff}.grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}.panel{background:linear-gradient(145deg,#1d293beF,#171e30f2);border:1px solid #ffffff14;border-radius:23px;padding:24px;margin-bottom:18px;min-width:0}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}.panel h3{font:800 17px Manrope;margin:0}.muted{color:var(--muted);font-size:12px}.btn{border:0;border-radius:12px;padding:12px 17px;background:linear-gradient(100deg,#5b77ff,#8c61ff);color:white;font-weight:800;cursor:pointer;box-shadow:0 8px 22px #536cff35}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}.btn.secondary{background:#ffffff10;border:1px solid var(--line);box-shadow:none;color:#dce4ff}.btn.danger{background:#ff668c1b;border:1px solid #ff668c55;color:#ff8eaa;box-shadow:none}.btn.small{padding:8px 11px;font-size:12px}.chart{height:190px;display:flex;align-items:end;gap:12px;padding:12px 4px 0;border-bottom:1px solid var(--line)}.barwrap{height:100%;flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:9px;min-width:0}.bar{width:min(34px,75%);min-height:4px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,#53e1d2,#5576ff);box-shadow:0 0 20px #536cff35}.barwrap span{font-size:10px;color:#8390ad}.legend{display:flex;gap:17px;flex-wrap:wrap;margin-top:15px;color:#99a6c5;font-size:12px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}.rows{display:grid;gap:17px}.catrow{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}.catname{font-weight:700;font-size:13px}.catvalue{font-size:12px;color:#aab5d1}.track{grid-column:1/-1;background:#ffffff12;height:9px;border-radius:20px;overflow:hidden}.fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#9d60ff,#ed70c2)}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:#99a6c5;font-weight:700;letter-spacing:.7px}.field input,.field select{width:100%;background:#0f1729;border:1px solid #ffffff1b;border-radius:12px;padding:13px 14px;color:#f1f4ff;outline:none}.field input:focus,.field select:focus{border-color:#7287ff;box-shadow:0 0 0 3px #657cff20}.field select option{background:#151d30}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab{padding:9px 14px;border-radius:30px;border:1px solid var(--line);background:#ffffff08;color:#aab5d1;cursor:pointer;font-size:12px;font-weight:700}.tab.active{background:#5a73ff32;border-color:#7186ff77;color:#fff}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:570px}th{text-align:left;color:#71809f;font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:12px;border-bottom:1px solid var(--line)}td{padding:14px 12px;border-bottom:1px solid #ffffff0c;font-size:13px}td:last-child,th:last-child{text-align:right}.badge{display:inline-block;padding:6px 9px;border-radius:20px;background:#ffffff10;color:#b7c3e2;font-size:10px;font-weight:800}.badge.in{background:#43dfa01c;color:#5ce7aa}.badge.out{background:#ff668c1b;color:#ff91ab}.badge.debt{background:#ffc45d1c;color:#ffd17e}.empty{text-align:center;color:#7f8ba8;padding:28px}.hidden{display:none!important}.section{display:none}.section.active{display:block}.debtgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.debtcard{background:#ffffff08;border:1px solid var(--line);border-radius:17px;padding:17px}.debtcard h4{margin:0 0 8px}.debtcard .big{font:800 22px Manrope;margin:10px 0}.debtmeta{display:flex;justify-content:space-between;color:#91a0bf;font-size:11px;gap:8px}.settingsrow{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);gap:20px}.toast{position:fixed;right:22px;bottom:22px;background:#1e2b43;border:1px solid #5bdfb0;color:#eafff6;padding:14px 18px;border-radius:13px;box-shadow:0 15px 45px #0008;z-index:9;display:none}.mobiletop{display:none}
+@media(max-width:1050px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.app{grid-template-columns:225px 1fr}.sidebar{padding:22px 13px}}
+@media(max-width:700px){.app{display:block}.sidebar{position:relative;height:auto;padding:12px;display:block;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:4px 6px 12px}.navlabel,.profile{display:none}.nav{display:flex;overflow:auto;gap:6px;padding-bottom:3px}.nav button{white-space:nowrap;padding:10px 12px;font-size:12px}.nav button .ico{width:auto}.main{padding:25px 14px 40px}.top{align-items:flex-start}.top h1{font-size:34px}.datepill{font-size:10px;padding:10px}.cards{gap:9px}.card{padding:15px;border-radius:17px}.amount{font-size:21px;margin:12px 0 6px}.panel{padding:17px;border-radius:18px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.debtgrid{grid-template-columns:1fr}.chart{gap:5px;height:155px}}
+
+body.light{--bg:#eef2fb;--panel:#ffffff;--panel2:#f5f7ff;--line:#18264a20;--muted:#66718c;--text:#17213a;background:radial-gradient(ellipse at 15% 0%,#d5ddff 0,transparent 40%),radial-gradient(ellipse at 95% 100%,#eadcff 0,transparent 32%),#eef2fb;color:var(--text)}
+body.light .sidebar{background:#f8faffed;border-color:#17213a18}
+body.light .nav button{color:#596681}
+body.light .nav button.active,body.light .nav button:hover{color:#24345e;background:#536fff17;border-color:#536fff35}
+body.light .profile,body.light .panel,body.light .card{background:#ffffffd9;border-color:#17213a18;box-shadow:0 12px 30px #1d2b5010}
+body.light .card.primary{background:linear-gradient(135deg,#dce4ff,#cbd7ff);color:#17213a}
+body.light .card.primary .label,body.light .card.primary .hint{color:#59698f}
+body.light .datepill{background:#ffffffb8;color:#53617f}
+body.light .field input,body.light .field select,body.light #search{background:#f5f7ff;color:#17213a;border-color:#17213a20}
+body.light .btn.secondary{color:#29385f;background:#e9edfa}
+body.light th{color:#687493}
+body.light td{border-color:#17213a12}
+body.light .track{background:#17213a12}
+body.light .debtcard{background:#f7f8ff;border-color:#17213a18}
+body.light .amount small{color:#65708b}
+body.light .tab{color:#53617f;background:#f3f5fc}
+body.light .tab.active{color:#334bba;background:#e5eaff}
+body.light .navlabel,body.light .brand small,body.light .profile small{color:#7c88a4}
+body.light .barwrap span,body.light .muted{color:#697694}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">N</div><div><b>NEO MONEY</b><small>SHAXSIY MOLIYA</small></div></div>
+  <div class="navlabel">MENYU</div>
+  <nav class="nav">
+    <button class="active" data-page="dashboard"><span class="ico">▦</span>Dashboard</button>
+    <button data-page="transactions"><span class="ico">☷</span>Barcha amallar</button>
+    <button data-page="debts"><span class="ico">⇄</span>Qarzlar</button>
+    <button data-page="budget"><span class="ico">◉</span>Budjet</button>
+    <button data-page="statistics"><span class="ico">▥</span>Statistika</button>
+    <button data-page="settings"><span class="ico">⚙</span>Sozlamalar</button>
+  </nav>
+  <div class="profile"><div class="avatar">M</div><div><b>Foydalanuvchi</b><small>Shaxsiy moliya</small></div></div>
+</aside>
+<main class="main">
+<header class="top"><div><div class="eyebrow" id="eyebrow">— SHAXSIY MOLIYA</div><h1 id="pageTitle">Dashboard</h1><div class="sub" id="pageSub">Pul oqimingizni bir joyda boshqaring</div></div><div style="display:flex;gap:9px;align-items:center;flex-wrap:wrap;justify-content:flex-end">
+<select id="languageSelect" aria-label="Language" style="background:#ffffff10;color:inherit;border:1px solid var(--line);padding:11px 12px;border-radius:24px;outline:none"><option value="uz">🇺🇿 O‘zbek</option><option value="en">🇬🇧 English</option><option value="ru">🇷🇺 Русский</option><option value="tr">🇹🇷 Türkçe</option><option value="ar">🇸🇦 العربية</option></select>
+<button id="themeToggle" class="btn secondary" type="button" style="padding:11px 13px">☀️ Kunduz</button>
+<div class="datepill">🟢 <span id="today"></span></div></div></header>
+
+<section class="section active" id="dashboard">
+  <div class="cards">
+    <div class="card primary"><div class="label">UMUMIY BALANS</div><div class="amount" id="balance">0 <small>so'm</small></div><div class="hint">Daromad − xarajatlar</div></div>
+    <div class="card"><div class="label">JAMI DAROMAD</div><div class="amount green" id="incomeTotal">0 <small>so'm</small></div><div class="hint">Kirim qilingan mablag'</div></div>
+    <div class="card"><div class="label">JAMI XARAJAT</div><div class="amount red" id="expenseTotal">0 <small>so'm</small></div><div class="hint">Sarflangan mablag'</div></div>
+    <div class="card"><div class="label">SOF QARZ</div><div class="amount" id="debtTotal">0 <small>so'm</small></div><div class="hint">Sizga qarz − siz olgan qarz</div></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div class="panelhead"><h3>So'nggi 7 kun</h3><span class="muted">Kirim va chiqim</span></div><div class="chart" id="weekChart"></div><div class="legend"><span><i class="dot" style="background:#43dfa0"></i>Daromad</span><span><i class="dot" style="background:#ff668c"></i>Xarajat</span></div></div>
+    <div class="panel"><div class="panelhead"><h3>Kategoriyalar bo'yicha</h3><span class="muted">Xarajatlar</span></div><div class="rows" id="categoryBars"></div></div>
+  </div>
+  <div class="panel"><div class="panelhead"><h3>Tezkor amal</h3><span class="muted">Yangi yozuv qo'shish</span></div>
+    <form id="quickForm" class="formgrid">
+      <div class="field"><label>AMAL TURI</label><select id="qtype"><option value="expense">Xarajat</option><option value="income">Daromad</option></select></div>
+      <div class="field"><label>SUMMA (SO'M)</label><input id="qamount" type="number" min="1" step="1" placeholder="Masalan: 50000" required></div>
+      <div class="field"><label>IZOH</label><input id="qnote" placeholder="Nima uchun?" required></div>
+      <div class="field"><label>KATEGORIYA</label><select id="qcat"><option>Ovqat</option><option>Transport</option><option>O'yin</option><option>Ta'lim</option><option>Uy-ro'zg'or</option><option>Maosh</option><option>Sovg'a</option><option>Boshqa</option></select></div>
+      <div class="field full"><button class="btn" type="submit">＋ Saqlash</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="transactions">
+  <div class="panel">
+    <div class="panelhead"><h3>Barcha moliyaviy amallar</h3><input id="search" placeholder="Qidirish..." style="max-width:220px;background:#0f1729;border:1px solid var(--line);padding:10px 13px;border-radius:11px;color:white"></div>
+    <div class="tabs"><button class="tab active" data-filter="all">Barchasi</button><button class="tab" data-filter="income">Daromad</button><button class="tab" data-filter="expense">Xarajat</button></div>
+    <div class="tablewrap"><table><thead><tr><th>Izoh</th><th>Kategoriya</th><th>Sana</th><th>Turi</th><th>Summa</th><th></th></tr></thead><tbody id="transactionRows"></tbody></table></div>
+  </div>
+</section>
+
+<section class="section" id="debts">
+  <div class="cards">
+    <div class="card"><div class="label">SIZGA QARZ</div><div class="amount green" id="owedToMe">0 <small>so'm</small></div><div class="hint">Qaytarib olishingiz kerak</div></div>
+    <div class="card"><div class="label">SIZ OLGAN QARZ</div><div class="amount red" id="iOwe">0 <small>so'm</small></div><div class="hint">Qaytarishingiz kerak</div></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div class="panelhead"><h3>Qarz qo'shish</h3></div>
+      <form id="debtForm" class="formgrid">
+        <div class="field"><label>QARZ TURI</label><select id="dtype"><option value="lent">Men qarz berdim</option><option value="borrowed">Men qarz oldim</option></select></div>
+        <div class="field"><label>SUMMA (SO'M)</label><input id="damount" type="number" min="1" placeholder="100000" required></div>
+        <div class="field full"><label>ODAM ISMI</label><input id="dperson" placeholder="Masalan: Ali" required></div>
+        <div class="field"><label>SANA</label><input id="ddate" type="date" required></div>
+        <div class="field"><label>QAYTARISH MUDDATI</label><input id="ddue" type="date"></div>
+        <div class="field full"><label>IZOH</label><input id="dnote" placeholder="Ixtiyoriy izoh"></div>
+        <div class="field full"><button class="btn" type="submit">＋ Qarz saqlash</button></div>
+      </form>
+    </div>
+    <div class="panel"><div class="panelhead"><h3>Qarzlar ro'yxati</h3><span class="muted">To'lovni qayd etish mumkin</span></div><div class="debtgrid" id="debtList"></div></div>
+  </div>
+</section>
+
+<section class="section" id="budget">
+  <div class="grid2">
+    <div class="panel"><div class="panelhead"><h3>Oylik budjet belgilash</h3></div>
+      <form id="budgetForm" class="formgrid"><div class="field full"><label>BU OY UCHUN LIMIT (SO'M)</label><input id="budgetInput" type="number" min="0" placeholder="Masalan: 2000000"></div><div class="field full"><button class="btn" type="submit">Budjetni saqlash</button></div></form>
+    </div>
+    <div class="panel"><div class="panelhead"><h3>Budjet holati</h3></div><div class="amount" id="budgetSpent">0 <small>so'm</small></div><div class="muted" id="budgetCaption">Hozircha budjet belgilanmagan</div><div class="track" style="margin-top:20px;height:13px"><div class="fill" id="budgetFill" style="width:0%"></div></div></div>
+  </div>
+</section>
+
+<section class="section" id="statistics">
+  <div class="cards">
+    <div class="card primary"><div class="label">BUGUNGI XARAJAT</div><div class="amount" id="todayExpense">0 <small>so'm</small></div></div>
+    <div class="card"><div class="label">SHU OY DAROMADI</div><div class="amount green" id="monthIncome">0 <small>so'm</small></div></div>
+    <div class="card"><div class="label">SHU OY XARAJATI</div><div class="amount red" id="monthExpense">0 <small>so'm</small></div></div>
+    <div class="card"><div class="label">AMALLAR SONI</div><div class="amount" id="countTotal">0</div></div>
+  </div>
+  <div class="grid2"><div class="panel"><div class="panelhead"><h3>Xarajat kategoriyalari</h3></div><div class="rows" id="statsCategories"></div></div><div class="panel"><div class="panelhead"><h3>Moliyaviy xulosa</h3></div><div id="summaryText" class="sub" style="line-height:2"></div></div></div>
+</section>
+
+<section class="section" id="settings">
+  <div class="panel"><div class="panelhead"><h3>Sozlamalar</h3></div>
+    <div class="settingsrow"><div><b>Ma'lumotlarni saqlash</b><div class="muted">Barcha yozuvlar shu brauzerda saqlanadi</div></div><span class="badge in">Local storage</span></div>
+    <div class="settingsrow"><div><b>Ma'lumotlarni eksport qilish</b><div class="muted">Zaxira nusxasini JSON fayl qilib yuklab oling</div></div><button class="btn secondary" id="exportBtn">Eksport</button></div>
+    <div class="settingsrow"><div><b>Barcha ma'lumotlarni tozalash</b><div class="muted">Bu amalni ortga qaytarib bo'lmaydi</div></div><button class="btn danger" id="clearBtn">Tozalash</button></div>
+  </div>
+</section>
+<div class="muted" style="text-align:center;padding:18px">NEO MONEY · Shaxsiy moliyangiz — o'z nazoratingizda</div>
+</main></div><div class="toast" id="toast"></div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id), money=n=>Math.round(Number(n)||0).toLocaleString('uz-UZ')+" so'm";
+const today=new Date(), iso=d=>{let x=new Date(d);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}, todayISO=iso(today), monthKey=todayISO.slice(0,7);
+$('today').textContent=today.toLocaleDateString('uz-UZ',{day:'numeric',month:'long',year:'numeric'});
+let data;try{data=JSON.parse(localStorage.getItem('muhammad_ali_moliya_v1'))||{transactions:[],debts:[],budget:0}}catch(e){data={transactions:[],debts:[],budget:0}}
+data.transactions=data.transactions||[];data.debts=data.debts||[];
+const save=()=>localStorage.setItem('muhammad_ali_moliya_v1',JSON.stringify(data));
+const toast=m=>{let t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.display='none',2600)};
+const sum=(arr,fn)=>arr.reduce((a,x)=>a+(fn?fn(x):Number(x.amount)||0),0);
+const tx=(type,amount,note,category,date=todayISO)=>{data.transactions.unshift({id:Date.now().toString(36)+Math.random().toString(36).slice(2),type,amount:Number(amount),note,category,date});save();render();toast('Ma’lumot muvaffaqiyatli saqlandi!')};
+function nav(page){document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===page));let titles={dashboard:['Dashboard','Pul oqimingizni bir joyda boshqaring'],transactions:['Barcha amallar','Daromad va xarajatlar tarixi'],debts:['Qarzlar','Kimdan olganingiz va kimga berganingiz'],budget:['Budjet','Oylik sarf-xarajat chegarangiz'],statistics:['Statistika','Moliyaviy holatingiz tahlili'],settings:['Sozlamalar','Ma’lumotlaringizni boshqaring']};$('pageTitle').textContent=titles[page][0];$('pageSub').textContent=titles[page][1];}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>nav(b.dataset.page)));
+$('quickForm').addEventListener('submit',e=>{e.preventDefault();let a=Number($('qamount').value),n=$('qnote').value.trim();if(!a||a<1||!n){toast('Summa va izohni to‘g‘ri kiriting');return}tx($('qtype').value,a,n,$('qcat').value)});
+let filter='all';
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));renderTransactions()}));
+$('search').addEventListener('input',renderTransactions);
+function renderTransactions(){let q=($('search').value||'').toLowerCase();let arr=data.transactions.filter(t=>(filter==='all'||t.type===filter)&&(`${t.note} ${t.category} ${t.date}`.toLowerCase().includes(q)));$('transactionRows').innerHTML=arr.length?arr.map(t=>`<tr><td><b>${esc(t.note)}</b></td><td>${esc(t.category||'Boshqa')}</td><td>${esc(t.date)}</td><td><span class="badge ${t.type==='income'?'in':'out'}">${t.type==='income'?'Daromad':'Xarajat'}</span></td><td class="${t.type==='income'?'green':'red'}"><b>${t.type==='income'?'+':'−'}${money(t.amount)}</b></td><td><button class="btn danger small" data-del-tx="${t.id}">O'chirish</button></td></tr>`).join(''):'<tr><td colspan="6" class="empty">Hozircha yozuv yo‘q</td></tr>'}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('transactionRows').addEventListener('click',e=>{let b=e.target.closest('[data-del-tx]');if(b&&confirm('Ushbu amalni o‘chirasizmi?')){data.transactions=data.transactions.filter(t=>t.id!==b.dataset.delTx);save();render();toast('Amal o‘chirildi')}});
+$('debtForm').addEventListener('submit',e=>{e.preventDefault();let amount=Number($('damount').value),person=$('dperson').value.trim();if(!amount||amount<1||!person){toast('Ism va summani kiriting');return}data.debts.unshift({id:Date.now().toString(36)+Math.random().toString(36).slice(2),type:$('dtype').value,amount,paid:0,person,date:$('ddate').value||todayISO,due:$('ddue').value,note:$('dnote').value.trim()});save();e.target.reset();$('ddate').value=todayISO;render();toast('Qarz saqlandi')});
+$('debtList').addEventListener('click',e=>{let pay=e.target.closest('[data-pay]'),del=e.target.closest('[data-del-debt]');if(pay){let d=data.debts.find(x=>x.id===pay.dataset.pay);if(d){let left=d.amount-d.paid, val=Number(prompt('Qancha to‘lov qilindi? Qolgan: '+money(left),left));if(val>0){d.paid=Math.min(d.amount,d.paid+val);save();render();toast('To‘lov qayd etildi')}}}if(del&&confirm('Qarz yozuvini o‘chirasizmi?')){data.debts=data.debts.filter(x=>x.id!==del.dataset.delDebt);save();render();toast('Qarz o‘chirildi')}});
+$('budgetForm').addEventListener('submit',e=>{e.preventDefault();data.budget=Math.max(0,Number($('budgetInput').value)||0);save();render();toast('Budjet saqlandi')});
+$('exportBtn').addEventListener('click',()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='muhammad-ali-moliya-zaxira.json';a.click();URL.revokeObjectURL(a.href)});
+$('clearBtn').addEventListener('click',()=>{if(confirm('Barcha daromad, xarajat, qarz va budjet yozuvlari o‘chirilsinmi?')){data={transactions:[],debts:[],budget:0};save();render();toast('Ma’lumotlar tozalandi')}});
+$('ddate').value=todayISO;
+function render(){
+const inc=sum(data.transactions.filter(t=>t.type==='income')),out=sum(data.transactions.filter(t=>t.type==='expense'));
+const lent=sum(data.debts.filter(d=>d.type==='lent'),d=>d.amount-d.paid),borrow=sum(data.debts.filter(d=>d.type==='borrowed'),d=>d.amount-d.paid);
+$('balance').innerHTML=money(inc-out)+' <small>so‘m</small>'; $('incomeTotal').innerHTML=money(inc)+' <small>so‘m</small>'; $('expenseTotal').innerHTML=money(out)+' <small>so‘m</small>'; $('debtTotal').innerHTML=money(lent-borrow)+' <small>so‘m</small>';
+$('owedToMe').innerHTML=money(lent)+' <small>so‘m</small>'; $('iOwe').innerHTML=money(borrow)+' <small>so‘m</small>';
+let cats={};data.transactions.filter(t=>t.type==='expense').forEach(t=>cats[t.category||'Boshqa']=(cats[t.category||'Boshqa']||0)+Number(t.amount));
+let max=Math.max(1,...Object.values(cats));let catHTML=Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="catrow"><span class="catname">${esc(k)}</span><span class="catvalue">${money(v)}</span><div class="track"><div class="fill" style="width:${v/max*100}%"></div></div></div>`).join('')||'<div class="empty">Xarajatlar kiritilmagan</div>';$('categoryBars').innerHTML=catHTML;$('statsCategories').innerHTML=catHTML;
+let days=[];for(let i=6;i>=0;i--){let d=new Date();d.setDate(d.getDate()-i);let key=iso(d);let a=sum(data.transactions.filter(t=>t.date===key&&t.type==='income')),b=sum(data.transactions.filter(t=>t.date===key&&t.type==='expense'));days.push({label:d.toLocaleDateString('uz-UZ',{weekday:'short'}),a,b})}
+let mx=Math.max(1,...days.flatMap(d=>[d.a,d.b]));$('weekChart').innerHTML=days.map(d=>`<div class="barwrap"><div style="height:100%;display:flex;align-items:end;gap:3px"><div class="bar" title="Daromad ${money(d.a)}" style="height:${Math.max(3,d.a/mx*100)}%;background:linear-gradient(#43dfa0,#1c9f8a)"></div><div class="bar" title="Xarajat ${money(d.b)}" style="height:${Math.max(3,d.b/mx*100)}%;background:linear-gradient(#ff8bb0,#c94c82)"></div></div><span>${d.label}</span></div>`).join('');
+$('transactionRows')&&renderTransactions();
+let monthTx=data.transactions.filter(t=>(t.date||'').startsWith(monthKey)),mi=sum(monthTx.filter(t=>t.type==='income')),mo=sum(monthTx.filter(t=>t.type==='expense')),todayOut=sum(data.transactions.filter(t=>t.date===todayISO&&t.type==='expense'));
+$('todayExpense').innerHTML=money(todayOut)+' <small>so‘m</small>'; $('monthIncome').innerHTML=money(mi)+' <small>so‘m</small>'; $('monthExpense').innerHTML=money(mo)+' <small>so‘m</small>'; $('countTotal').textContent=data.transactions.length;
+$('summaryText').innerHTML=`Jami daromad: <b class="green">${money(inc)}</b><br>Jami xarajat: <b class="red">${money(out)}</b><br>Daromad va xarajat farqi: <b>${money(inc-out)}</b><br>Sizga qaytarilishi kerak: <b class="green">${money(lent)}</b><br>Siz qaytarishingiz kerak: <b class="red">${money(borrow)}</b>`;
+$('budgetInput').value=data.budget||'';$('budgetSpent').innerHTML=money(mo)+' <small>so‘m</small>';let pct=data.budget?Math.min(100,mo/data.budget*100):0;$('budgetFill').style.width=pct+'%';$('budgetCaption').textContent=data.budget?`Budjet: ${money(data.budget)} · ${pct.toFixed(0)}% ishlatilgan · Qoldi: ${money(data.budget-mo)}`:'Hozircha budjet belgilanmagan';
+$('debtList').innerHTML=data.debts.length?data.debts.map(d=>{let left=d.amount-d.paid;return `<div class="debtcard"><div class="debtmeta"><span class="badge ${d.type==='lent'?'in':'debt'}">${d.type==='lent'?'Siz qarz berdingiz':'Siz qarz oldingiz'}</span><span>${esc(d.date)}</span></div><h4 style="margin-top:12px">${esc(d.person)}</h4><div class="big">${money(left)}</div><div class="debtmeta"><span>Jami: ${money(d.amount)}</span><span>To‘langan: ${money(d.paid)}</span></div>${d.due?`<div class="muted" style="margin-top:8px">Muddat: ${esc(d.due)}</div>`:''}${d.note?`<div class="muted" style="margin-top:6px">${esc(d.note)}</div>`:''}<div style="display:flex;gap:7px;margin-top:14px"><button class="btn small" data-pay="${d.id}" ${left<=0?'disabled':''}>To‘lov qo‘shish</button><button class="btn danger small" data-del-debt="${d.id}">O‘chirish</button></div></div>`}).join(''):'<div class="empty">Hozircha qarz yozilmagan</div>';
+setLanguage($('languageSelect').value);
+}
+
+const dictionaries={
+en:{
+"SHAXSIY MOLIYA":"PERSONAL FINANCE","Dashboard":"Dashboard","Pul oqimingizni bir joyda boshqaring":"Manage all your money in one place","Barcha amallar":"All transactions","Daromad va xarajatlar tarixi":"Income and expense history","Qarzlar":"Debts","Kimdan olganingiz va kimga berganingiz":"Money you borrowed and lent","Budjet":"Budget","Oylik sarf-xarajat chegarangiz":"Your monthly spending limit","Statistika":"Statistics","Moliyaviy holatingiz tahlili":"Your financial overview","Sozlamalar":"Settings","Ma’lumotlaringizni boshqaring":"Manage your data","UMUMIY BALANS":"TOTAL BALANCE","JAMI DAROMAD":"TOTAL INCOME","JAMI XARAJAT":"TOTAL EXPENSES","SOF QARZ":"NET DEBT","Daromad − xarajatlar":"Income minus expenses","Kirim qilingan mablag'":"Money received","Sarflangan mablag'":"Money spent","Sizga qarz − siz olgan qarz":"Owed to you − borrowed by you","So'nggi 7 kun":"Last 7 days","Kirim va chiqim":"Income and expenses","Kategoriyalar bo'yicha":"By category","Xarajatlar":"Expenses","Tezkor amal":"Quick action","Yangi yozuv qo'shish":"Add a new record","AMAL TURI":"TRANSACTION TYPE","Xarajat":"Expense","Daromad":"Income","SUMMA (SO'M)":"AMOUNT","IZOH":"DESCRIPTION","Nima uchun?":"What was it for?","KATEGORIYA":"CATEGORY","＋ Saqlash":"+ Save","Qidirish...":"Search...","Barchasi":"All","Qarz qo'shish":"Add a debt","QARZ TURI":"DEBT TYPE","Men qarz berdim":"I lent money","Men qarz oldim":"I borrowed money","ODAM ISMI":"PERSON'S NAME","SANA":"DATE","QAYTARISH MUDDATI":"DUE DATE","Ixtiyoriy izoh":"Optional note","＋ Qarz saqlash":"+ Save debt","Qarzlar ro'yxati":"Debt list","To'lovni qayd etish mumkin":"Payments can be recorded","Oylik budjet belgilash":"Set monthly budget","BU OY UCHUN LIMIT (SO'M)":"MONTHLY LIMIT","Budjetni saqlash":"Save budget","Budjet holati":"Budget status","Hozircha budjet belgilanmagan":"No budget set yet","BUGUNGI XARAJAT":"TODAY'S EXPENSES","SHU OY DAROMADI":"THIS MONTH'S INCOME","SHU OY XARAJATI":"THIS MONTH'S EXPENSES","AMALLAR SONI":"TRANSACTION COUNT","Xarajat kategoriyalari":"Expense categories","Moliyaviy xulosa":"Financial summary","Eksport":"Export","Tozalash":"Clear","Ma'lumotlarni saqlash":"Data storage","Barcha yozuvlar shu brauzerda saqlanadi":"All records are stored in this browser","Ma'lumotlarni eksport qilish":"Export data","Zaxira nusxasini JSON fayl qilib yuklab oling":"Download a backup as a JSON file","Barcha ma'lumotlarni tozalash":"Clear all data","Bu amalni ortga qaytarib bo'lmaydi":"This action cannot be undone","Kunduz":"Light","Tungi":"Dark","SHAXSIY MOLIYA":"PERSONAL FINANCE","XARAJAT DAFTARI":"MONEY MANAGER","Foydalanuvchi":"User","Shaxsiy moliya":"Personal finance","Barcha amallar":"All transactions","Qarzlar":"Debts","Budjet":"Budget","Statistika":"Statistics","Sozlamalar":"Settings","Qarz saqlandi":"Debt saved","To'lov qo'shish":"Add payment","O'chirish":"Delete","Hozircha qarz yozilmagan":"No debts yet","Hozircha yozuv yo‘q":"No records yet"
+},
+ru:{
+"SHAXSIY MOLIYA":"ЛИЧНЫЕ ФИНАНСЫ","Dashboard":"Главная","Pul oqimingizni bir joyda boshqaring":"Управляйте всеми финансами в одном месте","Barcha amallar":"Все операции","Daromad va xarajatlar tarixi":"История доходов и расходов","Qarzlar":"Долги","Kimdan olganingiz va kimga berganingiz":"Кому вы должны и кто должен вам","Budjet":"Бюджет","Oylik sarf-xarajat chegarangiz":"Месячный лимит расходов","Statistika":"Статистика","Moliyaviy holatingiz tahlili":"Анализ вашего финансового состояния","Sozlamalar":"Настройки","Ma’lumotlaringizni boshqaring":"Управление данными","UMUMIY BALANS":"ОБЩИЙ БАЛАНС","JAMI DAROMAD":"ОБЩИЙ ДОХОД","JAMI XARAJAT":"ОБЩИЕ РАСХОДЫ","SOF QARZ":"ЧИСТЫЙ ДОЛГ","Daromad − xarajatlar":"Доходы минус расходы","Kirim qilingan mablag'":"Полученные средства","Sarflangan mablag'":"Потраченные средства","So'nggi 7 kun":"Последние 7 дней","Kirim va chiqim":"Доходы и расходы","Kategoriyalar bo'yicha":"По категориям","Tezkor amal":"Быстрая операция","Yangi yozuv qo'shish":"Добавить запись","AMAL TURI":"ТИП ОПЕРАЦИИ","Xarajat":"Расход","Daromad":"Доход","SUMMA (SO'M)":"СУММА","IZOH":"ОПИСАНИЕ","Nima uchun?":"На что?","KATEGORIYA":"КАТЕГОРИЯ","＋ Saqlash":"+ Сохранить","Qidirish...":"Поиск...","Barchasi":"Все","Qarz qo'shish":"Добавить долг","QARZ TURI":"ТИП ДОЛГА","Men qarz berdim":"Я одолжил","Men qarz oldim":"Я занял","ODAM ISMI":"ИМЯ ЧЕЛОВЕКА","SANA":"ДАТА","QAYTARISH MUDDATI":"СРОК ВОЗВРАТА","Ixtiyoriy izoh":"Комментарий (необязательно)","＋ Qarz saqlash":"+ Сохранить долг","Qarzlar ro'yxati":"Список долгов","To'lovni qayd etish mumkin":"Можно отмечать платежи","Oylik budjet belgilash":"Установить месячный бюджет","BU OY UCHUN LIMIT (SO'M)":"ЛИМИТ НА МЕСЯЦ","Budjetni saqlash":"Сохранить бюджет","Budjet holati":"Состояние бюджета","Hozircha budjet belgilanmagan":"Бюджет пока не задан","BUGUNGI XARAJAT":"РАСХОДЫ СЕГОДНЯ","SHU OY DAROMADI":"ДОХОД ЗА МЕСЯЦ","SHU OY XARAJATI":"РАСХОДЫ ЗА МЕСЯЦ","AMALLAR SONI":"ЧИСЛО ОПЕРАЦИЙ","Xarajat kategoriyalari":"Категории расходов","Moliyaviy xulosa":"Финансовая сводка","Eksport":"Экспорт","Tozalash":"Очистить","Ma'lumotlarni saqlash":"Хранение данных","Barcha yozuvlar shu brauzerda saqlanadi":"Все записи хранятся в этом браузере","Ma'lumotlarni eksport qilish":"Экспорт данных","Zaxira nusxasini JSON fayl qilib yuklab oling":"Скачайте резервную копию в JSON","Barcha ma'lumotlarni tozalash":"Удалить все данные","Bu amalni ortga qaytarib bo'lmaydi":"Это действие нельзя отменить","Kunduz":"День","Tungi":"Ночь","Foydalanuvchi":"Пользователь","Shaxsiy moliya":"Личные финансы","Hozircha qarz yozilmagan":"Долгов пока нет","Hozircha yozuv yo‘q":"Записей пока нет"
+},
+tr:{
+"SHAXSIY MOLIYA":"KİŞİSEL FİNANS","Dashboard":"Ana sayfa","Pul oqimingizni bir joyda boshqaring":"Tüm paranızı tek yerden yönetin","Barcha amallar":"Tüm işlemler","Daromad va xarajatlar tarixi":"Gelir ve gider geçmişi","Qarzlar":"Borçlar","Kimdan olganingiz va kimga berganingiz":"Aldığınız ve verdiğiniz borçlar","Budjet":"Bütçe","Oylik sarf-xarajat chegarangiz":"Aylık harcama limitiniz","Statistika":"İstatistikler","Moliyaviy holatingiz tahlili":"Finansal durumunuzun analizi","Sozlamalar":"Ayarlar","Ma’lumotlaringizni boshqaring":"Verilerinizi yönetin","UMUMIY BALANS":"TOPLAM BAKİYE","JAMI DAROMAD":"TOPLAM GELİR","JAMI XARAJAT":"TOPLAM GİDER","SOF QARZ":"NET BORÇ","Daromad − xarajatlar":"Gelir eksi gider","Kirim qilingan mablag'":"Alınan para","Sarflangan mablag'":"Harcanan para","So'nggi 7 kun":"Son 7 gün","Kirim va chiqim":"Gelir ve gider","Kategoriyalar bo'yicha":"Kategorilere göre","Tezkor amal":"Hızlı işlem","Yangi yozuv qo'shish":"Yeni kayıt ekle","AMAL TURI":"İŞLEM TÜRÜ","Xarajat":"Gider","Daromad":"Gelir","SUMMA (SO'M)":"TUTAR","IZOH":"AÇIKLAMA","Nima uchun?":"Ne için?","KATEGORIYA":"KATEGORİ","＋ Saqlash":"+ Kaydet","Qidirish...":"Ara...","Barchasi":"Tümü","Qarz qo'shish":"Borç ekle","QARZ TURI":"BORÇ TÜRÜ","Men qarz berdim":"Ben borç verdim","Men qarz oldim":"Ben borç aldım","ODAM ISMI":"KİŞİ ADI","SANA":"TARİH","QAYTARISH MUDDATI":"SON ÖDEME TARİHİ","Ixtiyoriy izoh":"İsteğe bağlı not","＋ Qarz saqlash":"+ Borcu kaydet","Qarzlar ro'yxati":"Borç listesi","To'lovni qayd etish mumkin":"Ödemeleri kaydedebilirsiniz","Oylik budjet belgilash":"Aylık bütçe belirle","BU OY UCHUN LIMIT (SO'M)":"AYLIK LİMİT","Budjetni saqlash":"Bütçeyi kaydet","Budjet holati":"Bütçe durumu","Hozircha budjet belgilanmagan":"Henüz bütçe belirlenmedi","BUGUNGI XARAJAT":"BUGÜNKÜ GİDER","SHU OY DAROMADI":"BU AYIN GELİRİ","SHU OY XARAJATI":"BU AYIN GİDERİ","AMALLAR SONI":"İŞLEM SAYISI","Xarajat kategoriyalari":"Gider kategorileri","Moliyaviy xulosa":"Finansal özet","Eksport":"Dışa aktar","Tozalash":"Temizle","Ma'lumotlarni saqlash":"Veri depolama","Barcha yozuvlar shu brauzerda saqlanadi":"Tüm kayıtlar bu tarayıcıda saklanır","Ma'lumotlarni eksport qilish":"Verileri dışa aktar","Zaxira nusxasini JSON fayl qilib yuklab oling":"JSON yedeğini indirin","Barcha ma'lumotlarni tozalash":"Tüm verileri temizle","Bu amalni ortga qaytarib bo'lmaydi":"Bu işlem geri alınamaz","Kunduz":"Gündüz","Tungi":"Gece","Foydalanuvchi":"Kullanıcı","Shaxsiy moliya":"Kişisel finans","Hozircha qarz yozilmagan":"Henüz borç yok","Hozircha yozuv yo‘q":"Henüz kayıt yok"
+},
+ar:{
+"SHAXSIY MOLIYA":"الإدارة المالية الشخصية","Dashboard":"الرئيسية","Pul oqimingizni bir joyda boshqaring":"أدر أموالك كلها من مكان واحد","Barcha amallar":"كل المعاملات","Daromad va xarajatlar tarixi":"سجل الدخل والمصروفات","Qarzlar":"الديون","Kimdan olganingiz va kimga berganingiz":"الأموال التي اقترضتها وأقرضتها","Budjet":"الميزانية","Oylik sarf-xarajat chegarangiz":"حد الإنفاق الشهري","Statistika":"الإحصائيات","Moliyaviy holatingiz tahlili":"تحليل وضعك المالي","Sozlamalar":"الإعدادات","Ma’lumotlaringizni boshqaring":"إدارة بياناتك","UMUMIY BALANS":"الرصيد الإجمالي","JAMI DAROMAD":"إجمالي الدخل","JAMI XARAJAT":"إجمالي المصروفات","SOF QARZ":"صافي الديون","Daromad − xarajatlar":"الدخل ناقص المصروفات","Kirim qilingan mablag'":"الأموال المستلمة","Sarflangan mablag'":"الأموال المنفقة","So'nggi 7 kun":"آخر 7 أيام","Kirim va chiqim":"الدخل والمصروفات","Kategoriyalar bo'yicha":"حسب الفئات","Tezkor amal":"إجراء سريع","Yangi yozuv qo'shish":"إضافة سجل جديد","AMAL TURI":"نوع العملية","Xarajat":"مصروف","Daromad":"دخل","SUMMA (SO'M)":"المبلغ","IZOH":"الوصف","Nima uchun?":"لأي غرض؟","KATEGORIYA":"الفئة","＋ Saqlash":"+ حفظ","Qidirish...":"بحث...","Barchasi":"الكل","Qarz qo'shish":"إضافة دين","QARZ TURI":"نوع الدين","Men qarz berdim":"أقرضت مالاً","Men qarz oldim":"اقترضت مالاً","ODAM ISMI":"اسم الشخص","SANA":"التاريخ","QAYTARISH MUDDATI":"تاريخ السداد","Ixtiyoriy izoh":"ملاحظة اختيارية","＋ Qarz saqlash":"+ حفظ الدين","Qarzlar ro'yxati":"قائمة الديون","To'lovni qayd etish mumkin":"يمكن تسجيل الدفعات","Oylik budjet belgilash":"تحديد الميزانية الشهرية","BU OY UCHUN LIMIT (SO'M)":"الحد الشهري","Budjetni saqlash":"حفظ الميزانية","Budjet holati":"حالة الميزانية","Hozircha budjet belgilanmagan":"لم يتم تحديد ميزانية","BUGUNGI XARAJAT":"مصروفات اليوم","SHU OY DAROMADI":"دخل هذا الشهر","SHU OY XARAJATI":"مصروفات هذا الشهر","AMALLAR SONI":"عدد العمليات","Xarajat kategoriyalari":"فئات المصروفات","Moliyaviy xulosa":"ملخص مالي","Eksport":"تصدير","Tozalash":"مسح","Ma'lumotlarni saqlash":"حفظ البيانات","Barcha yozuvlar shu brauzerda saqlanadi":"تُحفظ جميع السجلات في هذا المتصفح","Ma'lumotlarni eksport qilish":"تصدير البيانات","Zaxira nusxasini JSON fayl qilib yuklab oling":"تنزيل نسخة احتياطية JSON","Barcha ma'lumotlarni tozalash":"مسح جميع البيانات","Bu amalni ortga qaytarib bo'lmaydi":"لا يمكن التراجع عن هذا الإجراء","Kunduz":"نهار","Tungi":"ليل","Foydalanuvchi":"المستخدم","Shaxsiy moliya":"المالية الشخصية","Hozircha qarz yozilmagan":"لا توجد ديون بعد","Hozircha yozuv yo‘q":"لا توجد سجلات بعد"
+}};
+const originalTexts=new WeakMap();
+function setLanguage(lang){
+ const dict=dictionaries[lang]||{};
+ document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('body *').forEach(el=>{
+   if(el.children.length===0 && el.childNodes.length===1 && el.firstChild.nodeType===3){
+     if(!originalTexts.has(el))originalTexts.set(el,el.textContent);
+     const original=originalTexts.get(el).trim();
+     el.textContent=dict[original]||original;
+   }
+ });
+ document.querySelectorAll('input[placeholder],#search').forEach(el=>{
+   if(!el.dataset.origPlaceholder)el.dataset.origPlaceholder=el.placeholder;
+   const ph=el.dataset.origPlaceholder; el.placeholder=dict[ph]||ph;
+ });
+ $('themeToggle').textContent=document.body.classList.contains('light')?(lang==='ru'?'🌙 Ночь':lang==='en'?'🌙 Dark':lang==='tr'?'🌙 Gece':lang==='ar'?'🌙 ليل':'🌙 Tungi'):(lang==='ru'?'☀️ День':lang==='en'?'☀️ Light':lang==='tr'?'☀️ Gündüz':lang==='ar'?'☀️ نهار':'☀️ Kunduz');
+}
+const savedLang=localStorage.getItem('neo_money_lang')||'uz';$('languageSelect').value=savedLang;
+$('languageSelect').addEventListener('change',e=>{localStorage.setItem('neo_money_lang',e.target.value);setLanguage(e.target.value)});
+const savedTheme=localStorage.getItem('neo_money_theme')||'dark';if(savedTheme==='light')document.body.classList.add('light');
+$('themeToggle').addEventListener('click',()=>{document.body.classList.toggle('light');localStorage.setItem('neo_money_theme',document.body.classList.contains('light')?'light':'dark');setLanguage($('languageSelect').value)});
+
+render();setLanguage(savedLang);
+})();
+</script>
+</body></html>
